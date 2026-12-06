@@ -7,10 +7,12 @@
 A make.fun program entry for
 [Today's News in One Image: sum up Sunday 6 December 2026 in a single page](https://make.fun/bounty/u-nenkmaulana98-ops-today-s-news-in-one-image-sum-up-b7b495f1).
 
-`main.py` (stdlib + Pillow only, no network at runtime) draws a single
-1024×1024 newspaper front page — **The Sunday Globe** — summing up the world
-news of Sunday 6 December 2026, with one lead story plus five smaller stories,
-each naming its source and the date:
+`main.py` (pure standard library — no Pillow in the grading sandbox — and no
+network at runtime) draws a single 1024×1024 newspaper front page —
+**The Sunday Globe** — summing up the world news of Sunday 6 December 2026,
+with one lead story plus five smaller stories, each naming its source and the
+date. Text is rendered with an embedded 12px bitmap font; the PNG is written
+with `zlib` + `struct`:
 
 - **Lead — Iran claims US drone boat seized after F-16 crash** (Reuters)
 - **Trump names Waltz press secretary** (Associated Press)
